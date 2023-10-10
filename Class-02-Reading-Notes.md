@@ -1,4 +1,5 @@
 # How to Build a Computer
+Knowing how to build computers is an important first step to becoming a highly skilled IT professional!
 
 ## Which is better in a CPU, more cores or higher speed? Under which circumstances is that true? How many CPU cores does a computer need?
 - I believe this is one of those "to each his own" questions.  
