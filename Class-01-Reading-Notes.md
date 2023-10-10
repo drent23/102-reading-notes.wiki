@@ -1,4 +1,5 @@
 # Case Study: [The Big Hack](https://web.archive.org/web/20190330085155/https://www.bloomberg.com/news/features/2018-10-04/the-big-hack-how-china-used-a-tiny-chip-to-infiltrate-america-s-top-companies)
+#### This case study highlights one of the most significant hardware attacks and its resulting implications and ramifications of complex supply chains as they relate to technological outsourcing.
 
 ## How is a hardware hack different than a software hack?
 - HW attacks require onsite/physical access to components
@@ -13,3 +14,7 @@
 
 ## How were investigators able to trace the chips back to the source?
 - They basically worked their way backwards tracking invoices, manifests, and serial numbers to their respective manufacturing factories. 
+
+## Things I want to know more about
+- Although I know it's an entirely different lesson, I'd be interested in learning more about the manufacturing of motherboards
+- I'd also like to know more HW & SW hack techniques
